@@ -27,7 +27,10 @@ For example:
     }
 
 The second thing is registering your listener. This can be done with:
+
 `Event.addListener(instance of listener);`
+
 So for the BombExplodeListener example:
+
 `Event.addListener(new BombExplodeListener ());`
 
